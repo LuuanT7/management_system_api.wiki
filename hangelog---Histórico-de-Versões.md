@@ -1,6 +1,4 @@
-# Changelog / Histórico de Versões
-
-## [v1.0.0] - 2025-06-10
+# Changelog /Histórico de Versões
 
 ### Adicionado
 - Estrutura inicial com Express e TypeScript
